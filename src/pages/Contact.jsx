@@ -1,6 +1,6 @@
-
 import { MdEmail, MdLocationOn } from "react-icons/md";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { Phone } from "lucide-react";
 
 const Contact = () => {
   return (
@@ -9,13 +9,10 @@ const Contact = () => {
       className="min-h-screen bg-[#080914] px-5 py-24 sm:px-8 lg:px-16"
     >
       <div className="mx-auto max-w-6xl">
-
         {/* Parent Div - Two Columns */}
         <div className="grid grid-cols-1 items-start gap-12 md:grid-cols-2 lg:gap-20">
-
           {/* Left Side - Complete Contact Content */}
           <div className="space-y-8">
-
             {/* Heading */}
             <div>
               <p className="mb-4 text-sm font-semibold uppercase tracking-[4px] text-[#A78BFA]">
@@ -23,13 +20,12 @@ const Contact = () => {
               </p>
 
               <h2 className="text-3xl font-bold text-white sm:text-5xl">
-                Let's Work{" "}
-                <span className="text-[#A78BFA]">Together.</span>
+                Let's Work <span className="text-[#A78BFA]">Together.</span>
               </h2>
 
               <p className="mt-5 max-w-xl text-sm leading-7 text-gray-400 sm:text-base">
-                Have a project idea or an exciting opportunity? Feel free to
-                get in touch. I'd love to hear from you.
+                Have a project idea or an exciting opportunity? Feel free to get
+                in touch. I'd love to hear from you.
               </p>
             </div>
 
@@ -59,6 +55,19 @@ const Contact = () => {
               </div>
             </div>
 
+            <div className="flex items-center gap-4">
+              <div className="rounded-xl bg-[#7657FF]/15 p-3 text-[#A78BFA]">
+                <Phone size={22} />
+              </div>
+
+              <div>
+                <p className="text-xs text-gray-500">Phone Number</p>
+                <p className="mt-1 text-sm text-white">
+                  9564154851
+                </p>
+              </div>
+            </div>
+
             {/* Location */}
             <div className="flex items-center gap-4">
               <div className="rounded-xl bg-[#7657FF]/15 p-3 text-[#A78BFA]">
@@ -72,12 +81,11 @@ const Contact = () => {
                 </p>
               </div>
             </div>
+            
 
             {/* Social Links */}
             <div>
-              <p className="mb-4 text-sm font-semibold text-white">
-                Follow Me
-              </p>
+              <p className="mb-4 text-sm font-semibold text-white">Follow Me</p>
 
               <div className="flex gap-3">
                 <a
@@ -99,18 +107,15 @@ const Contact = () => {
                 </a>
               </div>
             </div>
-
           </div>
 
           {/* Right Side - Contact Form */}
           <div className="w-full rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
-
             <h3 className="mb-6 text-xl font-semibold text-white">
               Send Me a Message
             </h3>
 
             <div className="space-y-5">
-
               {/* Name */}
               <div>
                 <label className="mb-2 block text-sm text-gray-300">
@@ -170,10 +175,8 @@ const Contact = () => {
               >
                 Send Message
               </button>
-
             </div>
           </div>
-
         </div>
       </div>
     </section>

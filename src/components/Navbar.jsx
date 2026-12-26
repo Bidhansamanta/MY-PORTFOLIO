@@ -64,18 +64,6 @@ const Navbar = () => {
             ))}
           </div>
 
-          {/* Resume Button */}
-          <div className="hidden lg:block">
-            <a
-              href="/Bidhan-Samanta-Resume.pdf"
-              download
-              className="flex items-center gap-2 px-5 py-2.5 rounded-xl border border-[#7657FF]/40 text-white text-sm font-semibold hover:bg-[#7657FF] hover:border-[#7657FF] transition-all duration-300"
-            >
-              <Download size={16} />
-              Download Resume
-            </a>
-          </div>
-
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
