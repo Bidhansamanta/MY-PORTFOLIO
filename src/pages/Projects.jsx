@@ -28,7 +28,6 @@ const Projects = () => {
         "Express.js",
         "MongoDB",
         "REST API",
-        "JWT",
       ],
       github: "https://github.com/Bidhansamanta/FULL-STACK-E-COMMERCE",
       live: "https://shopora-e-commerce-bidhansamanta.netlify.app/",
