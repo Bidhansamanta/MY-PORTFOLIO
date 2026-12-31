@@ -31,7 +31,7 @@ const Projects = () => {
         "JWT",
       ],
       github: "https://github.com/Bidhansamanta/FULL-STACK-E-COMMERCE",
-      // live: "#",
+      live: "https://shopora-e-commerce-bidhansamanta.netlify.app/",
       image: "/commarce.png",
     },
   ];
