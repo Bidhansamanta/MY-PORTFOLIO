@@ -133,7 +133,7 @@ const Projects = () => {
                   <a
                     href={project.github}
                     target="_blank"
-                    rel="noreferrer"
+                     rel="noopener noreferrer"
                     className="flex items-center gap-2 text-sm font-medium text-gray-400 transition hover:text-[#A78BFA]"
                   >
                     <FaGithub size={17} />
@@ -143,7 +143,7 @@ const Projects = () => {
                   <a
                     href={project.live}
                     target="_blank"
-                    rel="noreferrer"
+                     rel="noopener noreferrer"
                     className="flex items-center gap-2 text-sm font-medium text-gray-400 transition hover:text-[#A78BFA]"
                   >
                     Live Demo
